@@ -1,0 +1,800 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GALLANT STORE | Outdoor Essentials</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="lutpi.css">
+</head>
+
+<body class="bg-[#A8BE9D] font-['Poppins']">
+
+    <!--NAVBAR-->
+
+    <nav class="bg-[#1B4332] fixed w-full z-50 top-0 left-0 shadow-md">
+
+        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto px-6 py-4">
+
+            <!-- LOGO -->
+
+            <a href="#home" class="flex items-center gap-3">
+
+                <img
+                    src="https://img.pikbest.com/png-images/20241110/-22earth-friendly-logo-design-22_11076999.png!sw800"
+                    class="h-9"
+                    alt="GALLANT Logo">
+
+                <span class="text-xl text-white font-semibold">
+                    GALLANT HERITAGE
+                </span>
+
+            </a>
+
+            <!-- MOBILE MENU BUTTON -->
+
+            <button
+                id="menu-toggle"
+                class="text-white text-2xl md:hidden"
+                aria-label="Buka menu"
+                aria-expanded="false">
+
+                ☰
+
+            </button>
+
+            <!-- NAVIGATION LINKS -->
+
+            <div id="navbar-menu" class="hidden w-full md:block md:w-auto">
+
+                <ul class="flex flex-col md:flex-row md:items-center md:gap-8 mt-4 md:mt-0">
+
+                    <li>
+                        <a href="#home" class="nav-link block py-2 text-white">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#about" class="nav-link block py-2 text-white">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#products" class="nav-link block py-2 text-white">
+                            Products
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#cart" class="nav-link block py-2 text-white">
+                            Cart (<span id="cart-count">0</span>)
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#contact" class="nav-link block py-2 text-white">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- HOME / HERO -->
+
+    <section id="home" class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center px-6 md:px-20 pt-36 pb-20">
+
+        <div class="flex flex-col justify-center">
+
+            <p class="text-[#2D6A4F] font-semibold tracking-widest uppercase text-sm mb-4">
+                Explore The Outdoors
+            </p>
+
+            <h1 class="font-['Playfair_Display'] text-4xl md:text-6xl font-bold text-[#1B4332] leading-tight mb-7">
+                Welcome to GALLANT
+            </h1>
+
+            <p class="text-base md:text-lg leading-relaxed text-[#26352B]">
+                GALLANT adalah toko perlengkapan outdoor yang menyediakan
+                berbagai kebutuhan untuk menemani setiap petualangan Anda.
+                Mulai dari sepatu gunung, tenda, carrier, hingga berbagai
+                perlengkapan alam bebas lainnya. Kami menghadirkan produk
+                berkualitas yang mengutamakan kenyamanan, ketahanan, dan
+                fungsionalitas untuk mendukung setiap perjalanan Anda.
+            </p>
+
+
+        </div>
+
+        <div>
+
+            <img
+                src="https://kab-nduga.kpu.go.id/public/kab-nduga/images/1763946498_09e7595e4da22553ef10.jpg"
+                alt="Outdoor Adventure"
+                class="w-full h-[350px] md:h-[450px] object-cover rounded-2xl shadow-xl">
+
+        </div>
+
+    </section>
+
+
+    <!--ABOUT US-->
+
+    <section id="about" class="px-6 md:px-20 py-20 bg-[#F1F0E6]">
+
+        <div class="max-w-6xl mx-auto">
+
+            <div class="text-center mb-14">
+
+                <p class="text-[#2D6A4F] font-semibold tracking-widest uppercase text-sm">
+                    Get to Know Us
+                </p>
+
+                <h2 class="font-['Playfair_Display'] text-4xl md:text-5xl font-bold text-[#1B4332] mt-3">
+                    About GALLANT HERITAGE
+                </h2>
+
+                <p class="max-w-3xl mx-auto mt-6 text-gray-600 leading-relaxed">
+                    GALLANT HERITAGE hadir sebagai toko perlengkapan outdoor
+                    yang menyediakan berbagai kebutuhan untuk para pecinta alam.
+                    Kami percaya bahwa setiap perjalanan membutuhkan perlengkapan
+                    yang tepat agar petualangan menjadi lebih nyaman dan berkesan.
+                </p>
+
+            </div>
+
+            <!-- WHY CHOOSE US -->
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <!-- CARD 1 -->
+
+                <div class="about-card bg-white p-8 rounded-2xl shadow-md text-center">
+
+                    <div class="text-5xl mb-5">
+                        🏕️
+                    </div>
+
+                    <h3 class="text-xl font-semibold text-[#1B4332] mb-3">
+                        Quality Products
+                    </h3>
+
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Menyediakan perlengkapan outdoor dengan kualitas
+                        yang dirancang untuk mendukung berbagai aktivitas.
+                    </p>
+
+                </div>
+
+                <!-- CARD 2 -->
+
+                <div class="about-card bg-white p-8 rounded-2xl shadow-md text-center">
+
+                    <div class="text-5xl mb-5">
+                        🎒
+                    </div>
+
+                    <h3 class="text-xl font-semibold text-[#1B4332] mb-3">
+                        Comfort & Function
+                    </h3>
+
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Mengutamakan kenyamanan dan fungsi produk untuk
+                        membantu perjalanan outdoor menjadi lebih praktis.
+                    </p>
+
+                </div>
+
+                <!-- CARD 3 -->
+
+                <div class="about-card bg-white p-8 rounded-2xl shadow-md text-center">
+
+                    <div class="text-5xl mb-5">
+                        ⛰️
+                    </div>
+
+                    <h3 class="text-xl font-semibold text-[#1B4332] mb-3">
+                        Adventure Ready
+                    </h3>
+
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Menyediakan berbagai pilihan perlengkapan untuk
+                        menemani kegiatan hiking, camping, dan trekking.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!--PRODUCTS-->
+
+    <section id="products" class="px-6 md:px-20 py-20">
+
+        <!-- SECTION TITLE -->
+
+        <div class="text-center mb-10">
+
+            <p class="text-[#2D6A4F] font-semibold tracking-widest uppercase text-sm">
+                Our Collection
+            </p>
+
+            <h2 class="font-['Playfair_Display'] text-4xl md:text-5xl font-bold text-[#1B4332] mt-3">
+                Our Products
+            </h2>
+
+            <p class="mt-4 text-[#26352B]">
+                Discover your outdoor essentials
+            </p>
+
+        </div>
+
+
+        <!-- CATEGORY FILTER -->
+
+        <div class="flex justify-center flex-wrap gap-3 mb-12">
+
+            <button type="button"
+                class="filter-btn is-active"
+                data-filter="all"
+                aria-pressed="true">
+
+                All Categories
+
+            </button>
+
+            <button type="button"
+                class="filter-btn"
+                data-filter="shoes"
+                aria-pressed="false">
+
+                Shoes
+
+            </button>
+
+            <button type="button"
+                class="filter-btn"
+                data-filter="bags"
+                aria-pressed="false">
+
+                Bags
+
+            </button>
+
+            <button type="button"
+                class="filter-btn"
+                data-filter="jacket"
+                aria-pressed="false">
+
+                Jacket
+
+            </button>
+
+            <button type="button"
+                class="filter-btn"
+                data-filter="tent"
+                aria-pressed="false">
+
+                Tent
+
+            </button>
+
+        </div>
+
+
+        <!-- PRODUCT GALLERY -->
+
+        <div id="gallery" class="grid grid-cols-2 md:grid-cols-3 gap-5 md:gap-7">
+
+
+            <!-- SHOES 1 -->
+
+            <div class="gallery-item" data-category="shoes">
+
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkIFQ2IKx1quFL26M59oWu0DbYPnQ_-zeCsWsf2CjTg2ZmUHzryesorg4&s=10"
+                    class="product-image"
+                    alt="Trail Running Shoes">
+
+                <div class="product-info">
+
+                    <h3>Trail Running Shoes</h3>
+
+                    <p>Sepatu untuk aktivitas outdoor.</p>
+
+                    <span>Rp450.000</span>
+
+                    <button onclick="addToCart(1)">
+                        + Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- SHOES 2 -->
+
+            <div class="gallery-item" data-category="shoes">
+
+                <img
+                    src="https://down-id.img.susercontent.com/file/id-11134207-7qul5-ljko3lraoduj07"
+                    class="product-image"
+                    alt="Trekking Shoes">
+
+                <div class="product-info">
+
+                    <h3>Trekking Shoes</h3>
+
+                    <p>Sepatu trekking nyaman dan kuat.</p>
+
+                    <span>Rp550.000</span>
+
+                    <button onclick="addToCart(2)">
+                        + Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- SHOES 3 -->
+
+            <div class="gallery-item" data-category="shoes">
+
+                <img
+                    src="https://s.alicdn.com/@sc04/kf/H5d32a542d4a44d6997fe3c0f28826789i.jpg"
+                    class="product-image"
+                    alt="Crampon Shoes">
+
+                <div class="product-info">
+
+                    <h3>Crampon Shoes</h3>
+
+                    <p>Sepatu untuk medan ekstrem.</p>
+
+                    <span>Rp650.000</span>
+
+                    <button onclick="addToCart(3)">
+                        + Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BAGS 1 -->
+
+            <div class="gallery-item" data-category="bags">
+
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1rSq-d-yGOffIjoPQ4wKcFOa6CxpZ5BkmSHWK32fJ4B3O8JTQapfZMn8&s=10"
+                    class="product-image"
+                    alt="Hydropack">
+
+                <div class="product-info">
+
+                    <h3>Hydropack</h3>
+
+                    <p>Tas air untuk aktivitas outdoor.</p>
+
+                    <span>Rp180.000</span>
+
+                    <button onclick="addToCart(4)">
+                        + Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BAGS 2 -->
+
+            <div class="gallery-item" data-category="bags">
+
+                <img
+                    src="https://contents.mediadecathlon.com/p2951811/k$6aed8cdacc35504d0232494cb40b3044/tas-carrier-pria-mt100-50l-simond-8735043.jpg?f=1920x0&format=auto"
+                    class="product-image"
+                    alt="Carrier Outdoor">
+
+                <div class="product-info">
+
+                    <h3>Carrier Outdoor</h3>
+
+                    <p>Tas carrier kapasitas besar.</p>
+
+                    <span>Rp350.000</span>
+
+                    <button onclick="addToCart(5)">
+                        + Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BAGS 3 -->
+
+            <div class="gallery-item" data-category="bags">
+
+                <img
+                    src="https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/111/MTA-99783902/brd-44261_tas-daypack-sekolah-tas-gunung-consina-type-andalucia_full04.jpg"
+                    class="product-image"
+                    alt="Daypack">
+
+                <div class="product-info">
+
+                    <h3>Daypack</h3>
+
+                    <p>Tas praktis untuk perjalanan singkat.</p>
+
+                    <span>Rp220.000</span>
+
+                    <button onclick="addToCart(6)">
+                        + Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- JACKET 1 -->
+
+            <div class="gallery-item" data-category="jacket">
+
+                <img
+                    src="https://www.techwearnow.com/cdn/shop/products/gorpcorejacket-6_1445x.png?v=1678764437"
+                    class="product-image"
+                    alt="Gorpcore Jacket">
+
+                <div class="product-info">
+
+                    <h3>Gorpcore Jacket</h3>
+
+                    <p>Jaket outdoor bergaya modern.</p>
+
+                    <span>Rp400.000</span>
+
+                    <button onclick="addToCart(7)">
+                        + Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- JACKET 2 -->
+
+            <div class="gallery-item" data-category="jacket">
+
+                <img
+                    src="https://www.everestoutdoor.com/cdn/shop/files/405219_101_m5.png?v=1760109011&width=600"
+                    class="product-image"
+                    alt="Puffer Jacket">
+
+                <div class="product-info">
+
+                    <h3>Puffer Jacket</h3>
+
+                    <p>Jaket hangat untuk cuaca dingin.</p>
+
+                    <span>Rp500.000</span>
+
+                    <button onclick="addToCart(8)">
+                        + Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- JACKET 3 -->
+
+            <div class="gallery-item" data-category="jacket">
+
+                <img
+                    src="https://www.diadora.com/dw/image/v2/BBPK_PRD/on/demandware.static/-/Sites-diadora-master/default/dw05818682/images/hi-res/102.183196_80013_30_HR.jpg?sw=1920"
+                    class="product-image"
+                    alt="Windbreaker Jacket">
+
+                <div class="product-info">
+
+                    <h3>Windbreaker Jacket</h3>
+
+                    <p>Jaket ringan untuk aktivitas outdoor.</p>
+
+                    <span>Rp380.000</span>
+
+                    <button onclick="addToCart(9)">
+                        + Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- TENT 1 -->
+
+            <div class="gallery-item" data-category="tent">
+
+                <img
+                    src="https://contents.mediadecathlon.com/p2425700/k$bd8d38a8b9d2502c20c3a5d6b99f2178/tenda-camping-mh100-xxl-4-orang-quechua-8755590.jpg?f=1920x0&format=auto"
+                    class="product-image"
+                    alt="Dome Camping">
+
+                <div class="product-info">
+
+                    <h3>Dome Camping</h3>
+
+                    <p>Tenda camping untuk keluarga.</p>
+
+                    <span>Rp850.000</span>
+
+                    <button onclick="addToCart(10)">
+                        + Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- TENT 2 -->
+
+            <div class="gallery-item" data-category="tent">
+
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw74ODtM1aOp3_uFBsa_iw--OAkYeSd-2TJjypUByEDA&s=10"
+                    class="product-image"
+                    alt="Tunnel Tent">
+
+                <div class="product-info">
+
+                    <h3>Tunnel Tent</h3>
+
+                    <p>Tenda camping model tunnel.</p>
+
+                    <span>Rp1.200.000</span>
+
+                    <button onclick="addToCart(11)">
+                        + Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- TENT 3 -->
+
+            <div class="gallery-item" data-category="tent">
+
+                <img
+                    src="https://i5.walmartimages.com/seo/Ozark-Trail-7-x-7-3-Person-A-Frame-Tent-13-44-lbs_f8add473-a320-405c-84b4-e5032cd1d52c.3bc58506d8055dc9d245b5adda40c43d.jpeg"
+                    class="product-image"
+                    alt="A-Frame Tent">
+
+                <div class="product-info">
+
+                    <h3>A-Frame Tent</h3>
+
+                    <p>Tenda praktis untuk camping.</p>
+
+                    <span>Rp750.000</span>
+
+                    <button onclick="addToCart(12)">
+                        + Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SHOPPING CART -->
+
+    <section id="cart" class="px-6 md:px-20 py-20">
+
+        <div class="max-w-5xl mx-auto bg-[#F1F0E6] rounded-2xl shadow-lg p-6 md:p-8">
+
+            <div class="mb-8">
+
+                <p class="text-[#2D6A4F] text-sm font-semibold tracking-widest uppercase">
+                    Your Selection
+                </p>
+
+                <h2 class="font-['Playfair_Display'] text-3xl md:text-4xl font-bold text-[#1B4332] mt-2">
+                    Shopping Cart
+                </h2>
+
+            </div>
+
+            <!-- CART ITEMS -->
+
+            <div id="cart-items" class="space-y-4">
+
+                <p class="text-gray-500">
+                    Keranjang masih kosong.
+                </p>
+
+            </div>
+
+            <!-- CART TOTAL -->
+
+            <div class="border-t border-gray-300 mt-8 pt-6">
+
+                <div class="flex justify-between items-center text-lg md:text-xl font-bold text-[#1B4332]">
+
+                    <span>Total:</span>
+
+                    <span id="cart-total">Rp0</span>
+
+                </div>
+
+                <button
+                    onclick="checkout()"
+                    class="w-full mt-6 bg-[#1B4332] text-white py-3 rounded-lg hover:bg-[#2D6A4F] transition font-semibold">
+
+                    Checkout via WhatsApp
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT / FOOTER -->
+
+    <section id="contact" class="px-6 md:px-20 py-12">
+
+        <footer class="bg-[#F1F0E6] rounded-2xl overflow-hidden shadow-lg">
+
+            <div class="grid grid-cols-1 lg:grid-cols-2">
+
+                <!-- FOOTER IMAGE -->
+
+                <div class="h-64 lg:h-full min-h-[300px]">
+
+                    <img
+                        src="Pendaki Menatap Pegunungan di Atas Awan.png"
+                        alt="Pendaki di pegunungan"
+                        class="w-full h-full object-cover">
+
+                </div>
+
+
+                <!-- FOOTER INFORMATION -->
+
+                <div class="p-8 md:p-12">
+
+                    <p class="text-[#2D6A4F] font-semibold tracking-widest uppercase text-sm">
+                        Get In Touch
+                    </p>
+
+                    <h2 class="font-['Playfair_Display'] text-3xl md:text-4xl font-bold text-[#1B4332] mt-3 mb-6">
+                        Hubungi Kami
+                    </h2>
+
+                    <p class="text-gray-600 text-sm mb-3">
+                        Untuk informasi dan pemesanan produk, hubungi kami melalui:
+                    </p>
+
+                    <a
+                        href="https://wa.me/6285726362281"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="text-xl md:text-2xl font-semibold text-[#1B4332] hover:text-[#2D6A4F] transition">
+
+                        +62 857-2636-2281
+
+                    </a>
+
+
+                    <!-- OPERATING HOURS -->
+
+                    <div class="mt-8">
+
+                        <h3 class="font-semibold text-[#1B4332] mb-3">
+                            Jam Operasional
+                        </h3>
+
+                        <ul class="space-y-2 text-sm text-gray-600">
+
+                            <li>
+                                Senin - Kamis: 10.00 - 17.00
+                            </li>
+
+                            <li>
+                                Weekend: 09.00 - 15.00
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <!-- FOOTER LINKS -->
+
+                    <div class="mt-10 pt-6 border-t border-gray-300">
+
+                        <div class="flex flex-wrap gap-5 text-sm text-gray-600">
+
+                            <a href="#home" class="hover:text-[#1B4332] transition">
+                                Home
+                            </a>
+
+                            <a href="#about" class="hover:text-[#1B4332] transition">
+                                About
+                            </a>
+
+                            <a href="#products" class="hover:text-[#1B4332] transition">
+                                Products
+                            </a>
+
+                            <a href="#cart" class="hover:text-[#1B4332] transition">
+                                Cart
+                            </a>
+
+                        </div>
+
+                        <p class="text-xs text-gray-500 mt-8">
+                            &copy; 2026 GALLANT HERITAGE. All rights reserved.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </footer>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="lutpi.js"></script>
+
+</body>
+</html>
